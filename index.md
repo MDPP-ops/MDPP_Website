@@ -113,7 +113,7 @@ permalink: /
           influences how the platform gets built.
         </p>
         <p class="text-secondary mb-4">
-          The date will be announced at the start of 2025. Sign up to the interest list now
+          The date will be announced at the start of 2027. Sign up to the interest list now
           to be among the first to receive details.
         </p>
         <a href="https://www.neworderoffashion.com/m-dpp"

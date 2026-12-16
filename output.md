@@ -157,12 +157,38 @@ permalink: /outputs/
       </div>
     </div>
 
+    <!-- WP3 -->
+    <div class="row mb-2">
+      <div class="col-12">
+        <p class="fw-semibold text-secondary small mb-2">WP3 — Technical Architecture and Platform Development</p>
+      </div>
+    </div>
+    <div class="row g-3 mb-5">
+      <div class="col-md-6 col-lg-4">
+        <div class="soft-card p-4 h-100 d-flex flex-column border-top border-primary border-3">
+          <div class="fw-semibold mb-1">M-DPP Platform Demo</div>
+          <div class="text-secondary small mb-3">
+            <span class="badge bg-primary bg-opacity-10 text-primary fw-normal">WP3</span>
+            Technical architecture and software development — Responsible IT
+          </div>
+          <p class="text-secondary mb-4">
+            A video walkthrough of the M-DPP platform built by Responsible IT. Shows how
+            molecular-level material data is captured, structured, and made accessible as a
+            Digital Product Passport — demonstrating the architecture in a working prototype.
+          </p>
+          <a href="{{ '/work/' | relative_url }}" class="btn btn-primary mt-auto">
+            Watch demo &rsaquo;
+          </a>
+        </div>
+      </div>
+    </div>
+
     <div class="row">
       <div class="col-md-6 col-lg-4">
         <div class="border rounded-4 p-4 bg-white">
           <p class="text-secondary mb-0">
-            The project started in 2025. Outputs will be added to this page as the research progresses.
-            Check back regularly or <a href="{{ '/contact' | relative_url }}">get in touch</a> to stay informed.
+            More outputs — including publications and open datasets — will be added as the research progresses.
+            <a href="{{ '/contact' | relative_url }}">Get in touch</a> to stay informed.
           </p>
         </div>
       </div>

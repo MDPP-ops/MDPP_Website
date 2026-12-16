@@ -166,6 +166,32 @@ title: About M-DPP
   </div>
 </section>
 
+<!-- CONSORTIUM -->
+<section class="py-5 bg-light border-top">
+  <div class="container">
+    <div class="row mb-4">
+      <div class="col-lg-9">
+        <div class="section-kicker mb-2">Consortium</div>
+        <h2 class="fw-bold">Who is behind M-DPP</h2>
+        <p class="text-secondary mb-0">
+          M-DPP is led by Amsterdam University of Applied Sciences (Fashion Research &amp; Technology
+          and Responsible IT) and HAN University of Applied Sciences (Biobased Innovations),
+          co-funded by NWO/SIA. Industry partners include byBorre, Knitwear Lab, New Order of
+          Fashion (NOoF), Candour.Digital, and DCTV.
+        </p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-12">
+        <img src="{{ '/assets/images/M-DPP_footer_consortium_line.jpg' | relative_url }}"
+             alt="M-DPP consortium partners"
+             class="img-fluid"
+             style="max-height: 80px; object-fit: contain;">
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- WHY NOW -->
 <section class="py-5 border-top">
   <div class="container">
@@ -173,9 +199,9 @@ title: About M-DPP
       <div class="col-lg-8">
         <h2 class="fw-bold mb-2">Why this matters now</h2>
         <p class="text-secondary mb-0">
-          Although July 2027 may seem distant, larger companies are already requesting DPP-style data,
+          With July 2027 less than a year away, larger companies are already requesting DPP-style data,
           pilot systems are being rolled out, and expectations about structure and terminology are being
-          fixed now. Small companies that prepare early are better positioned to maintain market access,
+          fixed now. Small companies that act now are better positioned to maintain market access,
           respond to customer requests, and avoid last-minute, costly adaptations.
         </p>
       </div>

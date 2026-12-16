@@ -37,10 +37,11 @@ permalink: /work/
             </div>
           </div>
           <p class="text-secondary mb-0">
-            Map the regulatory, technical, and organisational requirements for molecular-level
-            DPPs in the textile sector. This work package brings together SMEs, recyclers,
-            policymakers, and standards bodies to establish shared definitions, use cases,
-            and success criteria that guide the rest of the project.
+            Mapping the regulatory, technical, and organisational requirements for molecular-level
+            DPPs in the textile sector — bringing together SMEs, recyclers, policymakers, and
+            standards bodies to establish shared definitions and success criteria. A three-round
+            Delphi stakeholder consultation and three Industry Living Labs have been completed,
+            resulting in the <a href="{{ '/outputs/' | relative_url }}">DPP Requirement Report</a>.
           </p>
         </div>
       </div>
@@ -54,10 +55,10 @@ permalink: /work/
             </div>
           </div>
           <p class="text-secondary mb-0">
-            Develop a data model that links material identity at the molecular level to components
-            and finished products. This includes defining how molecular fingerprints, composition
+            Developing a data model that links material identity at the molecular level to
+            components and finished products — defining how molecular fingerprints, composition
             data, and provenance information are structured, stored, and referenced within a
-            DPP-compatible framework.
+            DPP-compatible framework. Work is ongoing in close coordination with WP3.
           </p>
         </div>
       </div>
@@ -71,10 +72,10 @@ permalink: /work/
             </div>
           </div>
           <p class="text-secondary mb-0">
-            Design and prototype the infrastructure for capturing molecular data, storing it
-            in an open reference database, and exchanging it across the value chain. The
-            architecture is built on open standards and accessible APIs, with the aim of
-            interoperating with emerging European data spaces and reporting systems (e.g., EPR).
+            Designing and building the infrastructure for capturing molecular data, storing it
+            in an open reference database, and exchanging it across the value chain. Responsible IT
+            has developed a working prototype of the M-DPP platform, built on open standards and
+            accessible APIs. See the <a href="#video">platform demo</a> below.
           </p>
         </div>
       </div>
@@ -88,11 +89,11 @@ permalink: /work/
             </div>
           </div>
           <p class="text-secondary mb-0">
-            Test the developed methods and infrastructure in real-world settings with Dutch
-            textile partners. Industry Living Labs with byBorre, Knitwear Lab, and New Order
-            of Fashion (NOoF) evaluate what works, what breaks, and what scales. A citizen-science
-            component investigates how end-users interact with DPP information, including aspects
-            of digital literacy, trust, and behaviour.
+            Testing the developed methods and infrastructure with Dutch textile partners through
+            Industry Living Labs with byBorre, Knitwear Lab, and New Order of Fashion (NOoF).
+            A first pilot has been completed and documented in the
+            <a href="{{ '/outputs/pilot-report/' | relative_url }}">Pilot Report on ownership in the textile ecosystem</a>.
+            A citizen-science component on DPP interaction is ongoing.
           </p>
         </div>
       </div>
@@ -102,7 +103,7 @@ permalink: /work/
 </section>
 
 <!-- VIDEO -->
-<section class="py-5 border-top">
+<section id="video" class="py-5 border-top">
   <div class="container">
     <div class="row g-5 align-items-start">
       <div class="col-lg-4">
