@@ -98,6 +98,59 @@ permalink: /
   </div>
 </section>
 
+<!-- UPCOMING WORKSHOP CTA -->
+<section class="py-5 border-top" style="background: linear-gradient(135deg, rgba(29,78,216,0.06) 0%, rgba(15,118,110,0.06) 100%);">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+
+      <div class="col-lg-5">
+        <div class="section-kicker mb-2">Upcoming</div>
+        <h2 class="fw-bold mb-3">Shape the M-DPP platform — join our upcoming workshop</h2>
+        <p class="text-secondary mb-3">
+          The M-DPP project is preparing an interactive workshop for textile industry
+          professionals. Whether you work in product development, sourcing, supply chain,
+          sustainability, compliance or product data management — your perspective directly
+          influences how the platform gets built.
+        </p>
+        <p class="text-secondary mb-4">
+          The date will be announced at the start of 2025. Sign up to the interest list now
+          to be among the first to receive details.
+        </p>
+        <a href="https://www.neworderoffashion.com/m-dpp"
+           class="btn btn-primary"
+           target="_blank" rel="noopener">
+          Join the interest list &rsaquo;
+        </a>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="soft-card p-4">
+          <div class="fw-semibold mb-3">During the workshop you will</div>
+          <ul class="list-unstyled mb-0">
+            <li class="d-flex gap-3 mb-3">
+              <span style="color: var(--primary); font-size: 1.1rem; line-height: 1.5;">&#10003;</span>
+              <span class="text-secondary">Get an early look at the DPP platform currently in development</span>
+            </li>
+            <li class="d-flex gap-3 mb-3">
+              <span style="color: var(--primary); font-size: 1.1rem; line-height: 1.5;">&#10003;</span>
+              <span class="text-secondary">Contribute to its interface, functionality and usability</span>
+            </li>
+            <li class="d-flex gap-3 mb-3">
+              <span style="color: var(--primary); font-size: 1.1rem; line-height: 1.5;">&#10003;</span>
+              <span class="text-secondary">Turn your professional experience into concrete input for further development</span>
+            </li>
+            <li class="d-flex gap-3">
+              <span style="color: var(--primary); font-size: 1.1rem; line-height: 1.5;">&#10003;</span>
+              <span class="text-secondary">Exchange insights with fellow textile industry professionals</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- WHY (RESEARCH GAP) -->
 <section id="why" class="py-5 bg-light border-top">
   <div class="container">
