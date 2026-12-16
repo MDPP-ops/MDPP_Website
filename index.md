@@ -212,6 +212,15 @@ permalink: /
       </div>
     </div>
 
+    <div class="row mt-3">
+      <div class="col-12">
+        <img src="{{ '/assets/images/dissolved_wool.jpg' | relative_url }}"
+             alt="Dissolved wool fibres — molecular identification research"
+             class="img-fluid rounded-4 w-100"
+             style="object-fit: cover; max-height: 420px;">
+      </div>
+    </div>
+
   </div>
 </section>
 
