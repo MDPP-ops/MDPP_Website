@@ -266,6 +266,15 @@ permalink: /
       </div>
     </div>
 
+    <div class="row mt-3">
+      <div class="col-12">
+        <img src="{{ '/assets/images/ill_ws2_presentation.jpg' | relative_url }}"
+             alt="Industry Living Lab workshop — participant presenting to the group"
+             class="img-fluid rounded-4 w-100"
+             style="object-fit: cover; max-height: 420px;">
+      </div>
+    </div>
+
   </div>
 </section>
 
