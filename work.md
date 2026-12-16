@@ -101,6 +101,34 @@ permalink: /work/
   </div>
 </section>
 
+<!-- VIDEO -->
+<section class="py-5 border-top">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-4">
+        <div class="section-kicker mb-2">Platform demo</div>
+        <h2 class="fw-bold mb-3">See the M-DPP tool in action</h2>
+        <p class="text-secondary mb-0">
+          Responsible IT built the M-DPP platform as part of Work Package 3. This video
+          walks through what a Digital Product Passport looks like in practice — how
+          molecular-level data is captured, structured, and made accessible across the
+          textile value chain.
+        </p>
+      </div>
+      <div class="col-lg-8">
+        <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-sm">
+          <iframe
+            src="https://www.youtube.com/embed/YOUTUBE_VIDEO_ID"
+            title="M-DPP platform demo — Responsible IT"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- CTA -->
 <section class="py-5">
   <div class="container">
