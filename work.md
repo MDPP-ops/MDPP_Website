@@ -118,7 +118,7 @@ permalink: /work/
       <div class="col-lg-8">
         <div class="ratio ratio-16x9 rounded-4 overflow-hidden shadow-sm">
           <iframe
-            src="https://www.youtube.com/embed/YOUTUBE_VIDEO_ID"
+            src="https://www.youtube.com/embed/2Ri1A-6p_3A"
             title="M-DPP platform demo — Responsible IT"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen>
